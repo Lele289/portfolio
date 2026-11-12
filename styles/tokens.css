@@ -1,0 +1,81 @@
+/* Design tokens del portfolio.
+   Valori presi da portfolio_wireframe.html (v1.1): è l'unico posto dove scrivere un colore.
+   Nomi come nella specifica, sezione 6.1. */
+:root {
+  /* Palette base (wireframe :root) */
+  --color-bg: #0a0d12;
+  --color-surface: #121821;
+  --color-surface-2: #17202c;
+  --color-border: #283445;
+  --color-text: #f3f6fa;
+  --color-muted: #a0afc2;
+  --color-accent: #ff965a;
+  --color-accent-2: #70d7cd;
+
+  /* Colori secondari usati nel CSS del wireframe */
+  --color-header-bg: #0a0d12e8;
+  --color-on-accent: #17120e;
+  --color-on-monogram: #111111;
+  --color-border-strong: #576679;
+  --color-border-hover: #71859a;
+  --color-border-dashed: #526479;
+  --color-pill-text: #b5c2d1;
+  --color-tag-bg: #243142;
+  --color-tag-text: #c1d0df;
+  --color-body-soft: #bac7d4;
+  --color-cta-border: #885c48;
+  --color-cta-from: #2f211e;
+  --color-cta-to: #131921;
+  --color-art-symbol: #ffffff44;
+  --color-art-label: #b8c5d0;
+  --color-art-end: #121923;
+  --color-art-1: #213144;
+  --color-art-2: #183e43;
+  --color-art-3: #432b26;
+  --color-art-4: #273b54;
+  --color-art-5: #2a2f45;
+
+  /* Visual astratto dell'hero (decorativo) */
+  --viz-glow-accent: #ff965a33;
+  --viz-glow-accent-2: #70d7cd24;
+  --viz-bg-from: #131b26;
+  --viz-bg-to: #0d1119;
+  --viz-frame: #8da6c330;
+  --viz-screen: #0b1017bb;
+  --viz-screen-border: #6a88a850;
+  --viz-shadow: #0009;
+  --viz-line: #7d95ad36;
+  --viz-line-accent: #ff965a90;
+  --viz-box-from: #344352;
+  --viz-box-to: #17202b;
+  --viz-box-accent-from: #af6549;
+  --viz-box-accent-to: #263744;
+
+  /* Tipografia */
+  --font-sans: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: ui-monospace, "Cascadia Code", "SFMono-Regular", Consolas, monospace;
+  --text-base: 16px;
+  --leading-base: 1.6;
+  --text-lead: 19px;
+  --text-small: 13px;
+  --text-eyebrow: 12px;
+  --text-h1: clamp(43px, 6vw, 78px);
+  --text-h2: clamp(31px, 4vw, 47px);
+
+  /* Layout */
+  --max-width: 1200px;
+  --max-width-text: 760px;
+  --gutter: 26px;
+  --gutter-mobile: 18px;
+  --header-height: 78px;
+  --header-height-mobile: 66px;
+
+  /* Forme */
+  --radius-card: 18px;
+  --radius-panel: 24px;
+  --radius-button: 11px;
+  --radius-pill: 20px;
+
+  /* Movimento */
+  --transition-fast: 150ms;
+}
