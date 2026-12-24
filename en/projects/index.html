@@ -15,24 +15,24 @@
     <meta name="color-scheme" content="dark"/>
     <!--$-->
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-    <title>Projects — Nome Cognome</title>
+    <title>Projects — Daniele Pappalardo</title>
     <meta name="description" content="Software projects, interactive systems and technology integrations: the problem, the solution and the technical choices behind each."/>
-    <meta name="robots" content="noindex, nofollow"/>
+    <meta name="robots" content="index, follow, max-image-preview:large"/>
     <link href="https://lele289.github.io/portfolio/en/projects/" rel="canonical"/>
     <link hreflang="it" href="https://lele289.github.io/portfolio/it/progetti/" rel="alternate"/>
     <link hreflang="en" href="https://lele289.github.io/portfolio/en/projects/" rel="alternate"/>
     <link hreflang="x-default" href="https://lele289.github.io/portfolio/it/progetti/" rel="alternate"/>
     <meta property="og:type" content="website"/>
-    <meta property="og:site_name" content="Nome Cognome"/>
+    <meta property="og:site_name" content="Daniele Pappalardo"/>
     <meta property="og:locale" content="en_US"/>
     <meta property="og:locale:alternate" content="it_IT"/>
-    <meta property="og:title" content="Projects — Nome Cognome"/>
+    <meta property="og:title" content="Projects — Daniele Pappalardo"/>
     <meta property="og:description" content="Software projects, interactive systems and technology integrations: the problem, the solution and the technical choices behind each."/>
     <meta property="og:url" content="https://lele289.github.io/portfolio/en/projects/"/>
     <meta property="og:image" content="https://lele289.github.io/portfolio/og/og-en.png"/>
     <meta property="og:image:width" content="1200"/>
     <meta property="og:image:height" content="630"/>
-    <meta property="og:image:alt" content="Nome Cognome — Software Developer &amp; Creative Technologist"/>
+    <meta property="og:image:alt" content="Daniele Pappalardo — Software Developer &amp; Creative Technologist"/>
     <meta name="twitter:card" content="summary_large_image"/>
     <script type="application/ld+json">
       {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://lele289.github.io/portfolio/en/"},{"@type":"ListItem","position":2,"name":"Projects","item":"https://lele289.github.io/portfolio/en/projects/"}]}
@@ -41,17 +41,16 @@
   </head>
   <body>
     <a class="skip-link" href="#contenuto">Skip to content</a>
-    <div class="preview-banner" role="note">Work-in-progress preview: texts, images and projects are not yet approved.</div>
     <header class="top">
       <div class="nav wrap">
-        <a class="brand" aria-label="Nome Cognome: back to home" href="/portfolio/en/">
-          <span class="monogram" aria-hidden="true">NC</span>
-          <span>Nome Cognome<span class="brand-dot" aria-hidden="true">.</span></span>
+        <a class="brand" aria-label="Daniele Pappalardo: back to home" href="/portfolio/en/">
+          <span class="monogram" aria-hidden="true">DP</span>
+          <span>Daniele Pappalardo<span class="brand-dot" aria-hidden="true">.</span></span>
         </a>
         <nav class="menu" aria-label="Main menu">
           <ul>
             <li><a aria-current="page" href="/portfolio/en/projects/">Projects</a></li>
-            <li><a href="/portfolio/en/#expertise">Expertise</a></li>
+            <li><a href="/portfolio/en/#skills">Skills</a></li>
             <li><a href="/portfolio/en/about/">About</a></li>
             <li><a href="/portfolio/en/contact/">Contact</a></li>
           </ul>
@@ -66,7 +65,7 @@
             <nav aria-label="Main menu">
               <ul>
                 <li><a aria-current="page" href="/portfolio/en/projects/">Projects</a></li>
-                <li><a href="/portfolio/en/#expertise">Expertise</a></li>
+                <li><a href="/portfolio/en/#skills">Skills</a></li>
                 <li><a href="/portfolio/en/about/">About</a></li>
                 <li><a href="/portfolio/en/contact/">Contact</a></li>
               </ul>
@@ -81,70 +80,63 @@
         <section class="page-hero">
           <h1>Projects</h1>
           <p class="lead muted">
-            All published projects, with status and technology. Each case study covers the problem, the solution and the technical choices.
+            All published projects, with their status and technologies. Each case study covers the problem, the solution and the technical choices.
           </p>
         </section>
         <div class="cards">
-          <article class="project is-draft">
+          <article class="project">
             <div class="project-art art-interactive-systems">
-              <span class="art-symbol" aria-hidden="true">▣</span>
-              <span class="placeholder">Add real imagery</span>
-              <span class="draft-badge">Draft</span>
+              <picture>
+                <source srcset="/portfolio/media/mechane-touch-sezione-480.avif 480w, /portfolio/media/mechane-touch-sezione-800.avif 800w, /portfolio/media/mechane-touch-sezione-1200.avif 1200w, /portfolio/media/mechane-touch-sezione-1600.avif 1600w" sizes="(max-width: 760px) calc(100vw - 32px), 560px" type="image/avif"/>
+                <img srcset="/portfolio/media/mechane-touch-sezione-480.webp 480w, /portfolio/media/mechane-touch-sezione-800.webp 800w, /portfolio/media/mechane-touch-sezione-1200.webp 1200w, /portfolio/media/mechane-touch-sezione-1600.webp 1600w" sizes="(max-width: 760px) calc(100vw - 32px), 560px" decoding="async" loading="lazy" alt width="1600" height="900" src="/portfolio/media/mechane-touch-sezione-800.webp"/>
+              </picture>
             </div>
             <div class="project-body">
               <div class="project-top">
-                <h3><a class="card-link" href="/portfolio/en/projects/mechane/">Museo Mechané</a></h3>
+                <h3><a class="card-link" href="/portfolio/en/projects/mechane/">Museo Mechanè</a></h3>
                 <span class="pill">In development</span>
               </div>
-              <p class="muted">Interactive experiences and multimedia content delivery on touch devices.</p>
-              <ul class="tags" aria-label="Technologies"><li>Flutter</li><li>Android</li><li>Python</li><li>LAN</li></ul>
+              <p class="muted">
+                Local-network system for a museum's multimedia stations: a kiosk Android app, a Python server and a web admin panel to publish content.
+              </p>
+              <ul class="tags" aria-label="Technologies">
+                <li>Kotlin</li>
+                <li>Android</li>
+                <li>Python</li>
+                <li>FastAPI</li>
+                <li>SQLite</li>
+                <li>htmx</li>
+                <li>FFmpeg</li>
+              </ul>
             </div>
           </article>
-          <article class="project is-draft">
-            <div class="project-art art-software-engineering">
-              <span class="art-symbol" aria-hidden="true">⌘</span>
-              <span class="placeholder">Add real imagery</span>
-              <span class="draft-badge">Draft</span>
-            </div>
-            <div class="project-body">
-              <div class="project-top">
-                <h3><a class="card-link" href="/portfolio/en/projects/atlas/">Atlas — Civil Protection</a></h3>
-                <span class="pill">Status to confirm</span>
-              </div>
-              <p class="muted">Platform for operations, shifts, weather and live information.</p>
-              <ul class="tags" aria-label="Technologies"><li>Flutter</li><li>Flask</li><li>Redis</li><li>MySQL</li></ul>
-            </div>
-          </article>
-          <article class="project is-draft">
-            <div class="project-art art-live-location">
-              <span class="art-symbol" aria-hidden="true">◎</span>
-              <span class="placeholder">Add real imagery</span>
-              <span class="draft-badge">Draft</span>
-            </div>
-            <div class="project-body">
-              <div class="project-top">
-                <h3><a class="card-link" href="/portfolio/en/projects/tracking/">Procession GPS tracking</a></h3>
-                <span class="pill">Completed</span>
-              </div>
-              <p class="muted">GPS tracking system with live location displayed on a web map.</p>
-              <ul class="tags" aria-label="Technologies"><li>Python</li><li>GPS</li><li>Web map</li></ul>
-            </div>
-          </article>
-          <article class="project is-draft">
+          <article class="project">
             <div class="project-art art-web-development">
-              <span class="art-symbol" aria-hidden="true">◈</span>
-              <span class="placeholder">Add real imagery</span>
-              <span class="draft-badge">Draft</span>
+              <picture>
+                <source srcset="/portfolio/media/fondazione-home-desktop-480.avif 480w, /portfolio/media/fondazione-home-desktop-800.avif 800w, /portfolio/media/fondazione-home-desktop-1200.avif 1200w, /portfolio/media/fondazione-home-desktop-1600.avif 1600w" sizes="(max-width: 760px) calc(100vw - 32px), 560px" type="image/avif"/>
+                <img srcset="/portfolio/media/fondazione-home-desktop-480.webp 480w, /portfolio/media/fondazione-home-desktop-800.webp 800w, /portfolio/media/fondazione-home-desktop-1200.webp 1200w, /portfolio/media/fondazione-home-desktop-1600.webp 1600w" sizes="(max-width: 760px) calc(100vw - 32px), 560px" decoding="async" loading="lazy" alt width="1600" height="803" src="/portfolio/media/fondazione-home-desktop-800.webp"/>
+              </picture>
             </div>
             <div class="project-body">
               <div class="project-top">
                 <h3>
-                  <a class="card-link" href="/portfolio/en/projects/fondazione/">Santa Lucia Carri Foundation website</a>
+                  <a class="card-link" href="/portfolio/en/projects/fondazione/">Fondazione Carri di Santa Lucia website</a>
                 </h3>
-                <span class="pill">Nearing completion</span>
+                <span class="pill">Completed</span>
               </div>
-              <p class="muted">Institutional website presenting the Foundation, its activities and cultural heritage.</p>
-              <ul class="tags" aria-label="Technologies"><li>Jaspr</li><li>Dart</li><li>Flask</li><li>MySQL</li></ul>
+              <p class="muted">
+                The Foundation's new website, museum included: static HTML pages generated with Jaspr, to present the Carri and bring in bookings for museum visits.
+              </p>
+              <ul class="tags" aria-label="Technologies">
+                <li>Jaspr</li>
+                <li>Dart</li>
+                <li>Python</li>
+                <li>Pillow</li>
+                <li>Apache</li>
+                <li>Cloudflare</li>
+                <li>Flask</li>
+                <li>MySQL</li>
+              </ul>
               <a class="external-link" rel="noopener noreferrer" href="https://carrisantalucia.it" target="_blank">
                 Visit carrisantalucia.it
                 <span class="arrow" aria-hidden="true">↗</span>
@@ -153,35 +145,15 @@
             </div>
           </article>
         </div>
-        <section class="experience">
-          <h2 class="experience-title">Hands-on experience</h2>
-          <p class="muted section-intro">Field work, outside of software development.</p>
-          <div class="cards">
-            <article class="project is-draft">
-              <div class="project-art art-lighting">
-                <span class="art-symbol" aria-hidden="true">⌁</span>
-                <span class="placeholder">Add real imagery</span>
-                <span class="draft-badge">Draft</span>
-              </div>
-              <div class="project-body">
-                <div class="project-top">
-                  <h3><a class="card-link" href="/portfolio/en/experience/luci/">Junior Lighting Operator</a></h3>
-                  <span class="pill">Junior level</span>
-                </div>
-                <p class="muted">
-                  Entry-level lighting operation with consoles, LED fixtures and DMX control, still developing technical expertise.
-                </p>
-                <ul class="tags" aria-label="Technologies"><li>DMX</li><li>Console</li><li>LED</li></ul>
-              </div>
-            </article>
-          </div>
-        </section>
         <div class="page-end"></div>
       </div>
     </main>
     <footer class="wrap foot">
-      <span>© 2026 Nome Cognome</span>
-      <ul class="foot-links"><li><a hreflang="it" lang="it" href="/portfolio/it/progetti/">Versione italiana</a></li></ul>
+      <span>© 2026 Daniele Pappalardo</span>
+      <ul class="foot-links">
+        <li><a href="mailto:daniele.pappalardo@live.it">daniele.pappalardo@live.it</a></li>
+        <li><a hreflang="it" lang="it" href="/portfolio/it/progetti/">Versione italiana</a></li>
+      </ul>
     </footer>
   </body>
 </html>

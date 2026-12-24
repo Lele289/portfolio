@@ -113,10 +113,20 @@
   margin: 24px 0 30px;
 }
 
+.hero-media.has-image {
+  padding: 0;
+}
+
+.hero-media picture,
+.project-art picture {
+  display: contents;
+}
+
 .hero-media img {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  object-position: top;
 }
 
 .facts {
@@ -327,6 +337,19 @@
   border-radius: 12px;
 }
 
+/* Immagini verticali (per esempio uno schermo di telefono): strette e centrate invece di occupare
+   tutta la colonna. Si limita la larghezza del riquadro, non l'altezza dell'immagine: con
+   width:auto un'immagine a caricamento differito resta senza dimensioni e non si carica mai. */
+.gallery-item.verticale {
+  width: 100%;
+  max-width: 300px;
+  margin-inline: auto;
+}
+
+.gallery-item.verticale figcaption {
+  text-align: center;
+}
+
 .gallery-item figcaption {
   margin-top: 8px;
   color: var(--color-muted);
@@ -382,6 +405,11 @@
 
   .hero-media {
     aspect-ratio: 4 / 3;
+  }
+
+  /* Con una copertina vera (spesso uno screenshot orizzontale) il 4:3 ne taglierebbe i lati. */
+  .hero-media.has-image {
+    aspect-ratio: 16 / 9;
   }
 
   .twocol,
