@@ -277,6 +277,21 @@
     border-color var(--transition-fast);
 }
 
+/* Numero dispari di progetti: il primo occupa tutta la riga (immagine a sinistra, testo a destra),
+   così l'ultima card non resta sola. Sotto 851px le card sono già in colonna. */
+@media (min-width: 851px) {
+  .cards > .project:first-child:nth-last-child(odd):not(:last-child) {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 17px;
+  }
+
+  .cards > .project:first-child:nth-last-child(odd):not(:last-child) > .project-body {
+    align-self: center;
+  }
+}
+
 /* Effetto hover solo sulle card che porteranno a un case study (fase 3) */
 a.project:hover,
 .project:has(> a):hover {
